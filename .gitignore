@@ -1,0 +1,13 @@
+# Uploaded mentor media (generated at runtime)
+uploads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local env overrides (if added later)
+.env
+.env.local

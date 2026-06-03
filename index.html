@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Aspiration Mapping Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Aspiration Mapping</h1>
+      <p class="text-center" style="color: #7f8c8d; margin-bottom: 30px;">Connect students with mentors to achieve their dreams</p>
+    </header>
+    
+    <main>
+      <h2>Welcome Back</h2>
+      <form action="login.php" method="POST" class="login-form">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="Enter your email">
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required placeholder="Enter your password">
+        </div>
+
+        <div class="form-group">
+          <label for="role">Login As</label>
+          <select id="role" name="role" required>
+            <option value="">Select your role</option>
+            <option value="student">Student</option>
+            <option value="mentor">Mentor</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Sign In</button>
+        
+        <div class="text-center mt-20">
+          <p>New to our platform? <a href="register.html">Create an account</a></p>
+        </div>
+      </form>
+    </main>
+  </div>
+</body>
+</html>
